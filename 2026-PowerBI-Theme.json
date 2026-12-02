@@ -1,0 +1,89 @@
+{
+  "name": "HCA Washington",
+  "dataColors": ["#0077C8", "#003E51", "#509E2F", "#FF671F", "#5B7F95", "#925D9C", "#F2A900", "#D22630", "#97D700", "#CBA052"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A30",
+  "tableAccent": "#0077C8",
+  "good": "#0077C8",
+  "neutral": "#9A6A00",
+  "bad": "#D22630",
+  "maximum": "#003E51",
+  "center": "#5B7F95",
+  "minimum": "#E6F1F9",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#003E51" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#003E51" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#1F2A30" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#003E51" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }],
+        "outspace":   [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border":     [{ "show": true, "color": { "solid": { "color": "#E1E7EC" } }, "radius": 8 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#003E51" } }, "position": "Outer", "preset": "BottomRight", "shadowSpread": 0, "shadowBlur": 6, "shadowDistance": 1, "transparency": 88 }],
+        "title":      [{ "show": true, "fontColor": { "solid": { "color": "#003E51" } }, "fontFamily": "Segoe UI Semibold", "fontSize": 14, "alignment": "left" }],
+        "padding":    [{ "top": 12, "bottom": 12, "left": 16, "right": 16 }],
+        "visualHeader": [{ "show": true, "transparency": 0, "foreground": { "solid": { "color": "#5B7F95" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "data":   [{ "mode": "Dropdown" }],
+        "general":[{ "responsive": true }],
+        "selection": [{ "selectAllCheckboxEnabled": true, "singleSelect": false }],
+        "header": [{ "show": true, "fontColor": { "solid": { "color": "#5B7F95" } }, "fontFamily": "Segoe UI Bold", "textSize": 9, "outline": "None" }],
+        "items":  [{ "fontColor": { "solid": { "color": "#1F2A30" } }, "background": { "solid": { "color": "#FFFFFF" } }, "fontFamily": "Segoe UI", "textSize": 11, "outline": "Frame", "outlineColor": { "solid": { "color": "#C9D3DA" } } }],
+        "title":  [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "background": [{ "show": false }],
+        "padding": [{ "top": 0, "bottom": 0, "left": 0, "right": 0 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{ "gridVertical": false, "gridHorizontal": false, "rowPadding": 6, "outlineColor": { "solid": { "color": "#E1E7EC" } }, "textSize": 11 }],
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#003E51" } }, "backColor": { "solid": { "color": "#E6F1F9" } }, "fontFamily": "Segoe UI Semibold", "fontSize": 10, "outline": "Bottom only", "outlineColor": { "solid": { "color": "#0077C8" } }, "outlineWeight": 2, "wordWrap": true }],
+        "values": [{ "fontColorPrimary": { "solid": { "color": "#1F2A30" } }, "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "fontColorSecondary": { "solid": { "color": "#1F2A30" } }, "backColorSecondary": { "solid": { "color": "#F7F9FB" } }, "fontFamily": "Segoe UI", "fontSize": 10, "outline": "None", "wordWrap": false }],
+        "total": [{ "fontColor": { "solid": { "color": "#003E51" } }, "backColor": { "solid": { "color": "#FFFFFF" } }, "fontFamily": "Segoe UI Bold", "outline": "Top only", "outlineColor": { "solid": { "color": "#0077C8" } } }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "shape": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "top": 0, "bottom": 0, "left": 0, "right": 0 }]
+      }
+    },
+    "basicShape": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "top": 0, "bottom": 0, "left": 0, "right": 0 }]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "background": [{ "show": false }]
+      }
+    }
+  }
+}
